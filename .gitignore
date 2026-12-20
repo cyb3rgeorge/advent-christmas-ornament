@@ -1,1 +1,10 @@
 .DS_Store
+~ornament.kicad_pcb.lck
+~ornament.kicad_pro.lck
+~ornament.kicad_sch.lck
+fp-lib-table
+fp-lib-table.bak
+library.pretty/
+sym-lib-table
+sym-lib-table.bak
+ul_CD4017BE/
